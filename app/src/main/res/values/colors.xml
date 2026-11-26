@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary_orange">#FFFF6D00</color>
+    <color name="dark_orange">#FFE65100</color>
+    <color name="light_orange">#FFFF9E40</color>
+    <color name="background_orange">#FFFBE9E7</color>
+    <color name="cream_background">#FFF8F4F0</color>
+    <color name="card_background">#FFFFFFFF</color>
+    <color name="text_gray">#FF757575</color>
+</resources>
